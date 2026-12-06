@@ -1,3 +1,4 @@
+import CareerAdvice from "./components/CareerAdvice";
 import CategorySection from "./components/CategorySection";
 import FeaturedJobs from "./components/FeaturedJobs";
 import InterviewPrep from "./components/InterviewPrep";
@@ -44,12 +45,10 @@ function App() {
             </div>
           </div>
         </section>
-
         <CategorySection />
-
         <FeaturedJobs/>
-
         <InterviewPrep/>
+        <CareerAdvice/>
       </main>
     </>
   );
