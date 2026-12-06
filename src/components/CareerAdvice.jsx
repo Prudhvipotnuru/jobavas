@@ -27,31 +27,53 @@ const adviceArticles = [
 
 function CareerAdvice() {
     return (
-        <section id="advice" className="bg-amber-50 p-5">
-            <div className="flex justify-between py-5 px-3">
-                <div className="rounded-xl bg-blue-900 p-10 min-w-xl">
-                    <h1 className="text-5xl font-bold text-gray-200">Career Advices</h1>
+
+        <section id="advice" className="bg-amber-50 px-6 py-16">
+            <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 md:grid-cols-3">
+
+                <div className="rounded-xl bg-[#142D4E] p-8 md:col-span-1">
+                    <h2 className="text-4xl font-bold text-white">
+                        Career Advice
+                    </h2>
+                    <p className="mt-5 leading-relaxed text-gray-200">
+                        Practical guidance to help you navigate job searches,
+                        interviews, resumes and career growth.
+                    </p>
                 </div>
-                <div className="flex flex-col gap-6 px-10 py-12 max-w-7xl mx-auto">
+
+                <div className="md:col-span-2">
                     {adviceArticles.map((advice) => (
-                        <div className="flex flex-col gap-3 border-b pb-5 border-gray-400 group" key={advice.id}>
-                            <div className="flex gap-3 text-sm text-blue-950 uppercase">
-                                <h1>{advice.category}</h1>
-                                <p>•</p>
-                                <p>{advice.readTime}</p>
+                        <article
+                            key={advice.id}
+                            className="group flex flex-col gap-3 border-b border-gray-300 py-6"
+                        >
+                            <div className="flex gap-3 text-sm uppercase text-[#142D4E]">
+                                <span>{advice.category}</span>
+                                <span>•</span>
+                                <span>{advice.readTime}</span>
                             </div>
-                            <div className="flex flex-col justify-center items-start gap-3">
-                                <h1 className="text-xl font-bold">{advice.title}</h1>
-                                <p className="text-sm text-gray-500 font-light
-                                leading-relaxed">{advice.description}</p>
-                                <a href="#" className="text-orange-400 text-sm group-hover:space-x-2 flex 
-                                gap-1"><p>Read advice</p> <span className="">→</span></a>
-                            </div>
-                        </div>
+
+                            <h3 className="text-xl font-bold text-[#25364A]">
+                                {advice.title}
+                            </h3>
+
+                            <p className="leading-relaxed text-gray-600">
+                                {advice.description}
+                            </p>
+
+                            <a
+                                href="#"
+                                className="flex items-center gap-1 text-sm font-semibold text-amber-700 transition-all group-hover:gap-2"
+                            >
+                                Read advice <span>→</span>
+                            </a>
+                        </article>
                     ))}
                 </div>
+
             </div>
         </section>
+
     );
 }
 
