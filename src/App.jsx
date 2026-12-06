@@ -1,3 +1,4 @@
+import About from "./components/About";
 import CareerAdvice from "./components/CareerAdvice";
 import CategorySection from "./components/CategorySection";
 import FeaturedJobs from "./components/FeaturedJobs";
@@ -49,6 +50,7 @@ function App() {
         <FeaturedJobs/>
         <InterviewPrep/>
         <CareerAdvice/>
+        <About/>
       </main>
     </>
   );
