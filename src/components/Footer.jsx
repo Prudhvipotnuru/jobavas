@@ -11,17 +11,18 @@ function Footer() {
         { name: "Instagram", href: "https://www.instagram.com/jobavas2026/" }
     ]
     return (
-        <footer>
-            <div className="bg-[#142D4E] max-w-7xl p-3 text-white px-10">
+        <footer className="bg-[#142D4E] text-white">
+            <div className="mx-auto max-w-7xl px-6 py-10">
                 <div className="flex flex-col gap-3 border-b border-gray-100 pb-5">
                     <div className="flex justify-between">
                         <h3 className="text-4xl font-bold">Jobavas.</h3>
-                        <span className="bg-green-300 text-green-700 rounded-2xl p-1">Trust-first careers</span>
+                        <span className="bg-green-100 text-green-900 rounded-full px-2 py-1 inline-block 
+                        h-8 font-semibold">Trust-first careers</span>
                     </div>
                     <p className="text-sm font-medium">Your next opportunity starts here.</p>
                     <p className="text-md font-semibold">Real Opportunities. Practical Guidance.</p>
                 </div>
-                <div className="mt-5 grid grid-cols-2 border-b border-gray-100 pb-5">
+                <div className="mt-5 grid grid-cols-1 gap-8 md:grid-cols-2 border-b border-gray-100 pb-5">
                     <div className="flex flex-col gap-2">
                         <h4 className="font-semibold text-2xl">Explore</h4>
                         {navLinks.map((link) => (
@@ -41,13 +42,15 @@ function Footer() {
                                 key={link.name}
                                 href={link.href}
                                 className="text-md font-medium transition hover:text-[#D69A16]"
+                                target="_blank"
+                                rel="noopener noreferrer"
                             >
                                 {link.name}
                             </a>
                         ))}
                     </div>
                 </div>
-                <div className="m-4 text-center">
+                <div className="mt-5 text-center">
                     <span className="tracking-widest text-xs">© 2026 Jobavas. All rights reserved.</span>
                 </div>
             </div>
