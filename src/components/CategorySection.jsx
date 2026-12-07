@@ -1,12 +1,6 @@
+import categories from '../jsonFiles/categories.json'
+
 function CategorySection() {
-    const categories = [
-    { name: "Java Developer", count: "Java & Spring Boot" },
-    { name: "Frontend Developer", count: "React & JavaScript" },
-    { name: "Backend Developer", count: "APIs & Databases" },
-    { name: "Full Stack Developer", count: "Frontend & Backend" },
-    { name: "Data Analyst", count: "SQL & Analytics" },
-    { name: "Software Testing", count: "QA & Automation" },
-  ];
   return (
     <section className="bg-white px-6 py-20">
       <div className="mx-auto max-w-7xl">

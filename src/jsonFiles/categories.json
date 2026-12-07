@@ -1,0 +1,26 @@
+[
+    { 
+        "name": "Java Developer", 
+        "count": "Java & Spring Boot"
+    },
+    { 
+        "name": "Frontend Developer", 
+        "count": "React & JavaScript"
+    },
+    { 
+        "name": "Backend Developer", 
+        "count": "APIs & Databases"
+    },
+    { 
+        "name": "Full Stack Developer", 
+        "count": "Frontend & Backend"
+    },
+    { 
+        "name": "Data Analyst", 
+        "count": "SQL & Analytics"
+    },
+    { 
+        "name": "Software Testing", 
+        "count": "QA & Automation"
+    }
+]
