@@ -1,16 +1,8 @@
-
 import { useState } from "react";
+import navLinks from '../jsonFiles/navLinks.json'
 
 function Navbar() {
     const [menuOpen, setMenuOpen] = useState(false);
-
-    const navLinks = [
-        { name: "Home", href: "#home" },
-        { name: "Jobs", href: "#jobs" },
-        { name: "Interview Prep", href: "#preparation" },
-        { name: "Career Advice", href: "#advice" },
-        { name: "About", href: "#about" },
-    ];
 
     return (
         <nav className="sticky top-0 z-50 bg-white shadow-sm">

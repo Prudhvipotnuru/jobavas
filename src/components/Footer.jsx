@@ -1,15 +1,7 @@
+import navLinks from '../jsonFiles/navLinks.json'
+import socialMediaLinks from '../jsonFiles/socialMediaLinks.json'
+
 function Footer() {
-    const navLinks = [
-        { name: "Home", href: "#home" },
-        { name: "Jobs", href: "#jobs" },
-        { name: "Interview Prep", href: "#preparation" },
-        { name: "Career Advice", href: "#advice" },
-        { name: "About", href: "#about" },
-    ];
-    const socialMediaLinks = [
-        { name: "WhatsApp", href: "https://whatsapp.com/channel/0029VbEL2Qp2ER6mCszz9l2u" },
-        { name: "Instagram", href: "https://www.instagram.com/jobavas2026/" }
-    ]
     return (
         <footer className="bg-[#142D4E] text-white">
             <div className="mx-auto max-w-7xl px-6 py-10">

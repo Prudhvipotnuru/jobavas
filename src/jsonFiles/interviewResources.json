@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "category": "Java",
+        "readTime": 8,
+        "title": "15 Java Interview Questions Every Developer Should Know",
+        "description":  "Explore frequently asked Java questions covering OOP, collections, exceptions and multithreading.",
+        "url": "#"
+    },
+    {
+        "id": 2,
+        "category": "SQL",
+        "readTime": 10,
+        "title": "SQL Query Challenges to Improve Your Problem-Solving Skills",
+        "description": "Practice joins, window functions, subqueries and real-world database problems.",
+        "url": "#"
+    },
+    {
+        "id": 3,
+        "category": "Spring Boot",
+        "readTime": 7,
+        "title": "Understanding Spring Boot and REST API Development",
+        "description": "Learn the important concepts behind controllers, services, dependency injection and REST APIs.",
+        "url": "#"
+    },
+    {
+        "id": 4,
+        "category": "DSA",
+        "readTime": 12,
+        "title": "Master Sliding Window Problems in Java",
+        "description": "Understand how to solve common array and string problems using the sliding window technique.",
+        "url": "#"
+    }
+]

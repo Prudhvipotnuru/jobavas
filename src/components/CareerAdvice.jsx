@@ -1,29 +1,4 @@
-const adviceArticles = [
-    {
-        id: 1,
-        category: "Job Search",
-        title: "How to explain an employment gap in an interview",
-        description:
-            "Learn how to explain a career break honestly while keeping the focus on your skills and readiness.",
-        readTime: "5 min read",
-    },
-    {
-        id: 2,
-        category: "Resume",
-        title: "Build a resume that highlights your actual experience",
-        description:
-            "Understand how to present projects, technical skills and work experience clearly.",
-        readTime: "6 min read",
-    },
-    {
-        id: 3,
-        category: "Career Growth",
-        title: "How to prepare for your first technical interview",
-        description:
-            "A practical approach to preparing for coding, SQL and project-related questions.",
-        readTime: "7 min read",
-    },
-];
+import adviceArticles from '../jsonFiles/adviceArticles.json'
 
 function CareerAdvice() {
     return (

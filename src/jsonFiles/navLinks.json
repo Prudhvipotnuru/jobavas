@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Home",
+        "href": "#home"
+    },
+    {
+        "name": "Jobs",
+        "href": "#jobs"
+    },
+    {
+        "name": "Interview Prep",
+        "href": "#preparation"
+    },
+    {
+        "name": "Career Advice",
+        "href": "#advice"
+    },
+    {
+        "name": "About",
+        "href": "#about"
+    }
+]

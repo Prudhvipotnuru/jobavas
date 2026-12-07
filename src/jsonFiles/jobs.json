@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "role": "Java Developer",
+        "company": "Example Technologies",
+        "location": "Hyderabad",
+        "experience": "1-3 years",
+        "salary": "Not disclosed",
+        "type": "Full-time",
+        "applicationUrl": "#"
+    },
+    {
+        "id": 2,
+        "role": "React Developer",
+        "company": "Sample Digital",
+        "location": "Bengaluru",
+        "experience": "0-2 years",
+        "salary": "Not disclosed",
+        "type": "Full-time",
+        "applicationUrl": "#"
+    },
+    {
+        "id": 3,
+        "role": "Backend Developer",
+        "company": "Demo Softwares",
+        "location": "Remote",
+        "experience": "2-6 years",
+        "salary": "Not disclosed",
+        "type": "Remote",
+        "applicationUrl": "#"
+    }
+]
