@@ -2,6 +2,7 @@ import About from "./components/About";
 import CareerAdvice from "./components/CareerAdvice";
 import CategorySection from "./components/CategorySection";
 import FeaturedJobs from "./components/FeaturedJobs";
+import Footer from "./components/Footer";
 import InterviewPrep from "./components/InterviewPrep";
 import Navbar from "./components/Navbar";
 
@@ -52,6 +53,7 @@ function App() {
         <CareerAdvice/>
         <About/>
       </main>
+      <Footer/>
     </>
   );
 }

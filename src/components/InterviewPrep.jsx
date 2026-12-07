@@ -97,9 +97,12 @@ function InterviewPrep() {
 
                         <a
                             href="#"
-                            className="mt-10 inline-flex w-fit items-center gap-3 rounded-lg bg-[#F5B942] px-6 py-3 font-bold text-[#142D4E] transition hover:bg-amber-300 group"
+                            className="mt-10 inline-flex w-fit items-center gap-3 rounded-lg
+                         bg-[#F5B942] px-6 py-3 font-bold text-[#142D4E] transition
+                          hover:bg-amber-300 group"
                         >
-                            Start Practicing <span className="group-hover:translate-x-1">→</span>
+                            <p>Start Practicing </p>
+                            <span className="group-hover:translate-y-1 transition-all">→</span>
                         </a>
 
                     </div>

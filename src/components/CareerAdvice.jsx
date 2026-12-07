@@ -47,7 +47,7 @@ function CareerAdvice() {
                             key={advice.id}
                             className="group flex flex-col gap-3 border-b border-gray-300 py-6"
                         >
-                            <div className="flex gap-3 text-sm uppercase text-[#142D4E]">
+                            <div className="flex gap-3 text-sm uppercase text-[#142D4E] tracking-widest">
                                 <span>{advice.category}</span>
                                 <span>•</span>
                                 <span>{advice.readTime}</span>
