@@ -7,7 +7,12 @@
         "experience": "1-3 years",
         "salary": "Not disclosed",
         "type": "Full-time",
-        "applicationUrl": "#"
+        "applicationUrl": "#",
+        "featured": true,
+        "sourceUrl": "",
+        "verified": true,
+        "verifiedOn": "",
+        "status": "active"
     },
     {
         "id": 2,
@@ -17,7 +22,12 @@
         "experience": "0-2 years",
         "salary": "Not disclosed",
         "type": "Full-time",
-        "applicationUrl": "#"
+        "applicationUrl": "#",
+        "featured": true,
+        "sourceUrl": "",
+        "verified": true,
+        "verifiedOn": "",
+        "status": "active"
     },
     {
         "id": 3,
@@ -27,6 +37,11 @@
         "experience": "2-6 years",
         "salary": "Not disclosed",
         "type": "Remote",
-        "applicationUrl": "#"
+        "applicationUrl": "#",
+        "featured": true,
+        "sourceUrl": "",
+        "verified": true,
+        "verifiedOn": "",
+        "status": "active"
     }
 ]

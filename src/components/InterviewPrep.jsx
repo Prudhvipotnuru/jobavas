@@ -63,7 +63,7 @@ function InterviewPrep() {
                           hover:bg-amber-300 group"
                         >
                             <p>Start Practicing </p>
-                            <span className="group-hover:translate-y-1 transition-all">→</span>
+                            <span className="group-hover:translate-x-1 transition-all">→</span>
                         </a>
 
                     </div>
